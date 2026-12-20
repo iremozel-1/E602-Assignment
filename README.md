@@ -1,1 +1,3 @@
-# E602-Assignment
+# E602-Assignment 
+const test = "Hello";
+console.log(test);
